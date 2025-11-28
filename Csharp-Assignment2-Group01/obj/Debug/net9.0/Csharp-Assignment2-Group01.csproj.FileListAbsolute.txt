@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Csharp-Assignment2-Group01\bin\Debug\net9.0\Csharp-Assignment2-Group01.exe
+C:\Users\Lenovo\Csharp-Assignment2-Group01\bin\Debug\net9.0\Csharp-Assignment2-Group01.deps.json
+C:\Users\Lenovo\Csharp-Assignment2-Group01\bin\Debug\net9.0\Csharp-Assignment2-Group01.runtimeconfig.json
+C:\Users\Lenovo\Csharp-Assignment2-Group01\bin\Debug\net9.0\Csharp-Assignment2-Group01.dll
+C:\Users\Lenovo\Csharp-Assignment2-Group01\bin\Debug\net9.0\Csharp-Assignment2-Group01.pdb
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.AssemblyInfo.cs
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.dll
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\refint\Csharp-Assignment2-Group01.dll
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.pdb
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\Csharp-Assignment2-Group01.genruntimeconfig.cache
+C:\Users\Lenovo\Csharp-Assignment2-Group01\obj\Debug\net9.0\ref\Csharp-Assignment2-Group01.dll
